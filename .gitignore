@@ -1,0 +1,8 @@
+# 编译产物（发布版本请到 Gitee 的“发行版”下载）
+/dist/
+/vcopy
+/vcopy.exe
+/kylin-copy
+*.test
+*.exe
+*.syso
